@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Shanthi Biscuit Bakery</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600&family=PT+Sans:wght@400;700&family=Material+Symbols+Outlined:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--d:#291710;--g:#c49a52;--c:#fff3df;--c2:#fbefdb;--t:#e8d8bd;--l:#d4c5aa;--m:#594139}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{background:var(--c);color:var(--d);font:16px/24px 'PT Sans',sans-serif}
+a{color:inherit;text-decoration:none}img{display:block}
+h1,h2,h3,.serif{font-family:'Cormorant',serif;font-weight:600}
+h2{font-size:36px;line-height:44px;letter-spacing:-.2px}h3{font-size:22px;line-height:28px}
+.sm{font-size:14px;line-height:20px;letter-spacing:.1px;color:var(--m)}
+.kick{font-size:12px;line-height:16px;font-weight:700;letter-spacing:1.2px;text-transform:uppercase;color:var(--m)}
+.wrap{max-width:1280px;margin:auto;padding-left:24px;padding-right:24px}
+.btn{display:inline-block;border-radius:12px;background:var(--g);color:var(--d);font:700 14px/20px 'PT Sans',sans-serif;letter-spacing:.7px;padding:12px 24px;border:0;cursor:pointer}
+header{border-bottom:1px solid var(--l);background:#fff3dff2}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:72px}
+.logo{display:flex;gap:8px;align-items:center}
+.logo i{width:36px;height:36px;border-radius:50%;background:var(--d);color:var(--g);font:600 22px/36px 'Cormorant',serif;text-align:center}
+.logo b{display:block;font:600 22px/22px 'Cormorant',serif;letter-spacing:.55px;white-space:nowrap}
+.logo small{display:block;font:700 12px/14px 'PT Sans';letter-spacing:.6px;color:var(--m)}
+nav{display:flex;gap:32px;font-size:14px;line-height:20px;font-weight:700;letter-spacing:.8px;color:var(--m)}
+nav a:first-child{color:var(--d);border-bottom:2px solid var(--g);padding-bottom:6px;margin-bottom:-8px}
+.act{display:flex;gap:16px;align-items:center;font-size:14px;font-weight:700;letter-spacing:.8px}
+.act>a:first-child{padding:8px}.act .btn{padding:10px 24px}
+.hero{position:relative;background:var(--d);color:var(--c);overflow:hidden}
+.hero>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.shade{position:absolute;inset:0;background:linear-gradient(90deg,#291710,#291710d9 50%,#29171066)}
+.hero .wrap{position:relative;padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:24px}
+.hero .kick,.why .kick{color:var(--g)}
+h1{font-size:60px;line-height:66px;letter-spacing:-.5px}
+.lead{font-size:18px;line-height:28px;color:#fff3dfe6}
+.btns{display:flex;flex-wrap:wrap;gap:16px;padding-top:8px}.btns .btn{padding:14px 32px}
+.btns .line{background:none;color:var(--c);border:1px solid var(--g)}
+.sec{padding-top:80px;padding-bottom:80px;display:flex;flex-direction:column;gap:32px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px}
+.head>div{display:flex;flex-direction:column;gap:4px}
+.more{display:flex;gap:4px;align-items:center;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.8px;padding-top:8px;margin-top:auto}
+.head .more{font-size:14px;line-height:20px;margin:0;padding:0}
+.ms{font-family:'Material Symbols Outlined';font-size:16px;line-height:16px;width:16px;overflow:hidden}
+.i16{width:16px;height:16px}
+.g4,.g3{display:grid;gap:24px}.g4{grid-template-columns:repeat(4,1fr)}.g3{grid-template-columns:repeat(3,1fr)}
+.card{display:flex;flex-direction:column;border:1px solid var(--l);border-radius:16px;overflow:hidden;background:var(--c2)}
+.ph{aspect-ratio:4/3;background:var(--t)}.ph img,figure img{width:100%;height:100%;object-fit:cover}
+.body{flex:1;display:flex;flex-direction:column;gap:4px;padding:24px}
+.band{background:var(--t);border-block:1px solid var(--l)}
+.center{max-width:672px;margin:auto;text-align:center;display:flex;flex-direction:column;gap:4px}
+.center p:last-child{color:var(--m)}
+.sig{background:var(--c)}.price{display:flex;justify-content:space-between;align-items:baseline}.price b{letter-spacing:.1px}
+.desc{padding-top:4px;color:var(--m)}.up{letter-spacing:.6px;margin-top:auto}.sig .desc{margin-bottom:4px}
+.heritage{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding-top:80px;padding-bottom:80px}
+.frame{height:450.5px;border:1px solid var(--l);border-radius:24px;overflow:hidden;background:var(--t)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.copy{display:flex;flex-direction:column;gap:16px;align-items:flex-start;color:var(--m)}
+.copy h2{font-size:48px;line-height:54px;letter-spacing:-.25px;color:var(--d)}
+.copy .big{font-size:18px;line-height:28px}
+.dark{background:var(--d);color:var(--c);margin-top:8px;text-transform:uppercase}
+.why{background:var(--d);color:var(--c)}
+.why .g3{gap:32px;align-items:start}.why .g3>div{border-top:1px solid var(--g);padding-top:24px}
+.why h3{color:var(--g);margin-bottom:8px}.why .g3 p{color:#fff3dfd9}
+.gallery{display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:222px 222px;gap:16px}
+figure{border:1px solid var(--l);border-radius:16px;overflow:hidden;background:var(--t);min-height:0}
+figure:first-child{grid-area:1/1/3/3}
+.contact{background:var(--c2);border-top:1px solid var(--l)}
+.contact .wrap{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center;padding-top:80px;padding-bottom:80px}
+.infos{display:grid;grid-template-columns:1fr 1fr;gap:24px;padding-top:8px;width:100%}
+.info{display:flex;gap:8px;align-items:flex-start;color:var(--d)}.info h4{letter-spacing:.1px}
+.i24{width:24px;height:24px;margin-top:2px}.i24.pin{width:21.52px}
+.join{background:var(--t);border:1px solid var(--l);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:16px;align-items:flex-start;color:var(--m)}
+.join h3{font-size:28px;line-height:34px;color:var(--d)}.join .btn{margin-top:4px}
+footer{background:var(--d);border-top:1px solid #402b24;color:#fff3dfd9;font-size:14px;line-height:20px}
+.fg{display:grid;grid-template-columns:repeat(12,1fr);gap:32px;padding-top:48px;padding-bottom:48px}
+.fg>div{display:flex;flex-direction:column;gap:8px}.fg>div:nth-child(1){grid-column:1/span 5}.fg>div:nth-child(2){grid-column:6/span 3}.fg>div:nth-child(3){grid-column:9/span 4}
+footer .kick{color:var(--g)}footer .serif{color:var(--g);font-size:28px;line-height:34px}
+footer ul{list-style:none}footer li{padding:3px 0 1px;margin-bottom:4px}.dim{color:#fff3dfb3}
+.base{border-top:1px solid #402b24}.base .wrap{display:flex;justify-content:space-between;padding-top:16px;padding-bottom:16px}
+#login{display:grid;grid-template-columns:1fr 1fr;min-height:1024px}
+
+.left{position:relative;background:var(--d);color:var(--c);display:flex;flex-direction:column;justify-content:space-between;padding-bottom:28px;overflow:hidden}
+.left>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.left .shade{background:linear-gradient(0deg,#291710,#291710e6 50%,#291710a6)}
+.left .logo,.words{position:relative}.left .logo{padding:32px}.left .logo i{background:var(--g);color:var(--d)}.left .logo b{line-height:28px;letter-spacing:1.1px}
+.words{max-width:576px;padding:32px 32px 48px;display:flex;flex-direction:column;gap:16px}
+.words .kick{color:#ffeed9}.words h2{font-size:48px;line-height:54px}
+.panel{display:flex;align-items:center;justify-content:center;padding:24px;color:#65493a}
+.panel>div{width:100%;max-width:512px;display:flex;flex-direction:column;gap:24px}
+.back{font-size:14px;line-height:32px;font-weight:700;align-self:flex-start;white-space:pre}
+form{background:var(--c2);border:1px solid var(--l);border-radius:24px;padding:32px;display:flex;flex-direction:column;gap:24px}
+form h2{color:var(--d);line-height:42px;letter-spacing:0;margin-bottom:6px}
+.fields{display:flex;flex-direction:column;gap:16px}
+label{display:flex;flex-direction:column;gap:6px;font-size:12px;line-height:16px;font-weight:700;letter-spacing:.3px;color:var(--d)}
+input{height:50px;border:1px solid #9a806e;border-radius:12px;background:#fdf9fc;padding:0 16px;font:16px 'PT Sans',sans-serif}
+input::placeholder{color:#65493a}
+form .btn{height:48px;letter-spacing:.55px}
+@media(max-width:1100px){nav{display:none}.g4{grid-template-columns:1fr 1fr}.g3,.heritage,.contact .wrap{grid-template-columns:1fr}br{display:none}}
+@media(max-width:700px){.g4,.infos,#login{grid-template-columns:1fr}.head,header .wrap,.base .wrap{flex-direction:column;align-items:flex-start}header .wrap{height:auto;padding-block:12px;gap:8px}.logo b{font-size:18px;white-space:normal}h1{font-size:42px;line-height:48px}.gallery{grid-template-columns:1fr 1fr;grid-template-rows:none;grid-auto-rows:160px}.fg>div:nth-child(n){grid-column:1/-1}}
+dialog{width:min(1080px,94vw);height:min(720px,92vh);max-width:none;max-height:none;margin:auto;padding:0;border:0;border-radius:24px;overflow:auto;background:var(--c)}
+dialog::backdrop{background:#291710b3}body:has(dialog[open]){overflow:hidden}
+dialog #login{min-height:100%}
+</style></head><body>
+
+<div id="home">
+<header><div class="wrap"><a class="logo" href="#home"><i>S</i><span><b>SHANTHI BISCUIT BAKERY</b><small>EST. HERITAGE BAKERY</small></span></a>
+<nav><a href="#home">Home</a><a href="#products">Products</a><a href="#heritage">Our Heritage</a><a href="#contact">Contact</a></nav>
+<div class="act"><a href="#login" data-open>Sign In</a><a class="btn" href="#contact">JOIN OUR FAMILY</a></div></div></header>
+<main>
+<section class="hero"><img class="" src="assets/hero.png" alt="Artisan Indian breads, golden bakery buns, saffron laddus, crisp jalebis, and spiced Madras mixture on a mahogany table" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/c857e9a9a3135952.png'"><div class="shade"></div>
+<div class="wrap"><p class="kick">TRADITION IN EVERY BITE. HAPPINESS IN EVERY TASTE.</p><h1>Tradition in Every Bite.</h1>
+<p class="lead">At Shanthi Biscuit Bakery, every dawn begins with the aroma of freshly proofed<br> Indian breads, butter-glazed golden buns, pure cow-ghee laddus, crisp saffron<br> jalebis, and hand-tossed Madras mixture.</p>
+<div class="btns"><a class="btn" href="#products">EXPLORE PRODUCTS</a><a class="btn line" href="#contact">JOIN OUR FAMILY</a></div></div></section>
+<section class="wrap sec" id="products"><div class="head"><div><p class="kick">CRAFTED DAILY</p><h2>Explore Our Bakery Categories</h2></div><a class="more" href="#products">View Full Catalogue <span class="ms">arrow_forward</span></a></div>
+<div class="g4"><a class="card cat" href="#products"><div class="ph"><img class="" src="assets/breads.png" alt="Freshly baked Indian milk bread and soft ladi pav" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/1bdfbb59476253d8.png'"></div><div class="body"><h3>Indian Breads</h3><p class="sm">Pillow-soft ladi pav, milk loaves, and<br> spiced masala breads baked each<br> morning.</p><span class="more">Browse Breads <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></span></div></a>
+<a class="card cat" href="#products"><div class="ph"><img class="" src="assets/buns.png" alt="Golden butter-glazed Indian bakery buns" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/82fef60ea03f3b2d.png'"></div><div class="body"><h3>Fresh Bakery Buns</h3><p class="sm">Golden milk buns, sweet coconut buns,<br> and classic cream-filled bakery<br> favourites.</p><span class="more">Browse Buns <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></span></div></a>
+<a class="card cat" href="#products"><div class="ph"><img class="" src="assets/laddu.png" alt="Hand-rolled besan and motichoor laddus with pistachios" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/df90b2562312586a.png'"></div><div class="body"><h3>Traditional Indian Sweets</h3><p class="sm">Pure ghee laddus, saffron jalebis, and<br> melt-in-the-mouth Mysore pak.</p><span class="more">Browse Sweets <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></span></div></a>
+<a class="card cat" href="#products"><div class="ph"><img class="" src="assets/mixture.png" alt="Spiced Madras mixture with curry leaves and roasted cashews" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/69d4244f2ab5b287.png'"></div><div class="body"><h3>Savoury Mixture &amp; Snacks</h3><p class="sm">Crisp Madras mixture, kara sev, and<br> roasted cashew namkeen for evening<br> chai.</p><span class="more">Browse Snacks <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></span></div></a>
+</div></section>
+<section class="band"><div class="wrap sec"><div class="center"><p class="kick">HOUSE FAVOURITES</p><h2>Signature Creations</h2><p>Beloved across generations, prepared in small batches with pure cow ghee, Kashmiri saffron, and<br> stone-ground spices.</p></div>
+<div class="g3"><article class="card sig"><div class="ph"><img class="" src="assets/laddu.png" alt="Royal Saffron Besan Laddu" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/df90b2562312586a.png'"></div><div class="body"><div class="price"><h3>Saffron Besan Laddu</h3><b>₹380</b></div><p class="sm">250g Heritage Tin • Pure A2 Ghee</p><p class="desc">Slow-roasted gram flour folded with green<br> cardamom, toasted pistachios, and Kashmiri<br> saffron.</p><a class="more up" href="#products">ORDER IN CATALOGUE <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></a></div></article>
+<article class="card sig"><div class="ph"><img class="" src="assets/jalebi.png" alt="Crispy Kesar Jalebi" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/c34929131dedd836.png'"></div><div class="body"><div class="price"><h3>Crispy Kesar Jalebi</h3><b>₹260</b></div><p class="sm">250g Warm Box • Fermented Batter</p><p class="desc">Delicate, crackly spirals dipped in rose-water and<br> saffron syrup, finished with slivered almonds.</p><a class="more up" href="#products">ORDER IN CATALOGUE <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></a></div></article>
+<article class="card sig"><div class="ph"><img class="" src="assets/buns.png" alt="Golden Butter Milk Bun" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/82fef60ea03f3b2d.png'"></div><div class="body"><div class="price"><h3>Golden Milk Buns</h3><b>₹120</b></div><p class="sm">Pack of 4 • Morning Oven Batch</p><p class="desc">Cloud-soft enriched buns brushed with cultured<br> butter and toasted white sesame seeds.</p><a class="more up" href="#products">ORDER IN CATALOGUE <img class="i16" src="assets/arrow.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/b3403c783116796a.svg'"></a></div></article>
+</div></div></section>
+<section class="wrap heritage" id="heritage"><div class="frame"><img class="" src="assets/oven.png" alt="Inside Shanthi Biscuit Bakery traditional brick oven and freshly baked loaves" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/f85943ce96044cf0.png'"></div>
+<div class="copy"><p class="kick">OUR HERITAGE</p><h2>Baked with Memory,<br>Served with Grace.</h2>
+<p class="big">What began as a modest neighbourhood oven has grown into a cherished<br> culinary landmark. At Shanthi Biscuit Bakery, our master bakers still wake<br> before sunrise to knead small-batch doughs, roast gram flour in heavy brass<br> kadhais, and temper spices by hand.</p>
+<p>Every biscuit, bun, and festive sweet carries the patience of traditional Indian hospitality<br> —unhurried, generous, and deeply comforting.</p><a class="btn dark" href="#contact">BECOME A SHANTHI MEMBER</a></div></section>
+<section class="why"><div class="wrap sec"><div><p class="kick">THE SHANTHI PROMISE</p><h2>Why Choose Shanthi</h2></div><div class="g3"><div><h3>Pure Cow Ghee &amp; Real Saffron</h3><p>We never substitute flavour with artificial essences. Every<br> sweet and biscuit uses cultured butter, pure A2 ghee, and<br> whole-pod spices.</p></div>
+<div><h3>Baked Fresh Every Dawn</h3><p>Our breads and golden buns leave the oven at 5:30 AM<br> daily so every loaf reaches your table warm, fragrant,<br> and tender.</p></div>
+<div><h3>Zero Artificial Preservatives</h3><p>Honest pantry ingredients, traditional slow-roasting, and<br> small-batch care ensure clean, wholesome nourishment<br> for your family.</p></div>
+</div></div></section>
+<section class="wrap sec"><div class="head"><div><p class="kick">FROM OUR KITCHEN</p><h2>A Feast for the Senses</h2></div><p style="color:var(--m);max-width:448px">Warm textures, golden crusts, and saffron-kissed confections<br> captured fresh from our morning counter.</p></div>
+<div class="gallery"><figure><img class="" src="assets/jalebi.png" alt="Crispy saffron jalebis on handcrafted ceramic" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/c34929131dedd836.png'"></figure><figure><img class="" src="assets/buns.png" alt="Golden glazed bakery buns" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/82fef60ea03f3b2d.png'"></figure><figure><img class="" src="assets/breads.png" alt="Artisan Indian bread loaves" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/1bdfbb59476253d8.png'"></figure><figure><img class="" src="assets/laddu.png" alt="Saffron and pistachio besan laddus" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/df90b2562312586a.png'"></figure><figure><img class="" src="assets/mixture.png" alt="Madras savoury mixture" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/69d4244f2ab5b287.png'"></figure></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="copy"><p class="kick">VISIT OUR FLAGSHIP</p><h2 style="font-size:36px;line-height:44px">Welcome to Our Bakery</h2><p>Stop by for warm morning bread, festive sweet boxes, or an evening cup of filter<br> coffee alongside freshly fried mixture.</p><div class="infos"><div class="info"><img class="i24 pin" src="assets/pin.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/c623233b12f9561c.svg'"><div><h4>Address</h4><p class="sm">42 Luz Church Road, Mylapore, Chennai<br> 600004</p></div></div><div class="info"><img class="i24 clock" src="assets/clock.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/5913570f9ea6684d.svg'"><div><h4>Bakery Hours</h4><p class="sm">Daily, 6:00 AM – 9:30 PM</p></div></div><div class="info"><img class="i24 phone" src="assets/phone.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/9af773262d8784a7.svg'"><div><h4>Phone</h4><p class="sm">+91 44 2498 7120</p></div></div><div class="info"><img class="i24 mail" src="assets/mail.svg" alt="" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/0a233e72-47f1-492c-b2ca-5afcad387191/fe8f9772a10b134a.svg'"><div><h4>Email</h4><p class="sm">hello@shanthibakery.in</p></div></div></div></div>
+<div class="join"><h3>Join the Shanthi Family</h3><p>Create your account to receive seasonal festival pre-order access, fresh batch<br> alerts, and bespoke gifting invitations.</p><a class="btn" href="#login" data-open>CREATE ACCOUNT</a></div></div></section>
+</main>
+<footer><div class="wrap fg"><div><p class="serif">SHANTHI BISCUIT BAKERY</p><p style="font-size:16px;line-height:24px">"Tradition in Every Bite. Happiness in Every Taste."</p><p class="dim">Authentic Indian breads, golden buns, mithai, and savoury snacks crafted daily in<br> Mylapore, Chennai.</p></div>
+<div><h4 class="kick">EXPLORE</h4><ul><li><a href="#home">Home</a></li><li><a href="#products">Products Catalogue</a></li><li><a href="#contact">Customer Sign-Up</a></li><li><a href="#login" data-open>Sign In</a></li></ul></div>
+<div><h4 class="kick">VISIT &amp; CONTACT</h4><p>42 Luz Church Road, Mylapore, Chennai 600004</p><p>+91 44 2498 7120 • hello@shanthibakery.in</p><p class="dim">Open Daily: 6:00 AM – 9:30 PM</p></div></div>
+<div class="base"><div class="wrap dim"><p>© 2026 Shanthi Biscuit Bakery. All rights reserved.</p><p>Crafted with Tradition &amp; Care</p></div></div></footer>
+</div><dialog id="popup" aria-label="Sign in">
+<section id="login">
+<div class="left"><img class="" src="assets/login.png" alt="Traditional Indian sweets, golden laddus, crisp jalebis, and freshly baked bakery buns" onerror="this.onerror=null;this.src='https://www.figma.com/api/mcp/asset/1880e944-b5aa-4895-93da-e4ada9a95b3e/721e488430214097.png'"><div class="shade"></div>
+<a class="logo" href="#home" data-close><i>S</i><b>SHANTHI BISCUIT BAKERY</b></a>
+<div class="words"><p class="kick">TRADITION IN EVERY BITE. HAPPINESS IN EVERY TASTE.</p><h2>Good to See<br>You Again.</h2><p class="lead">Come back to the flavours you love.</p></div></div>
+<div class="panel"><div><a class="back" href="#home" data-close>←  Back to Home</a>
+<form id="signin"><div><h2>Welcome back</h2><p>Sign in to your Shanthi Biscuit Bakery account.</p></div>
+<div class="fields"><label>USERNAME<input type="text" name="username" required maxlength="50" placeholder="Enter your username"></label><label>AGE<input type="number" name="age" required min="1" max="120" placeholder="Enter your age"></label><label>PASSWORD<input type="password" name="password" required placeholder="Enter your password"></label></div>
+<button class="btn">SIGN IN</button><p id="msg" role="status"></p></form></div></div>
+</section>
+</dialog>
+<script>
+const d=document.getElementById('popup');
+document.addEventListener('click',e=>{
+ if(e.target.closest('[data-open]')){e.preventDefault();d.showModal()}
+ else if(e.target.closest('[data-close]')||e.target===d){e.preventDefault();d.close()}
+});
+</script>
+<script>
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbzqLc9gaBbGUpaf83LR0Wsp8ACs-9uCxr1G-lwuY_NdN83bZeVy9jxbX5P8CAJPxDIM/exec';
+document.getElementById('signin').addEventListener('submit', async e => {
+  e.preventDefault();
+  const form = e.target, msg = document.getElementById('msg'), btn = form.querySelector('button');
+  if (!SCRIPT_URL.startsWith('https://')) { msg.textContent = 'Sign-in is not connected yet.'; return; }
+  btn.disabled = true; msg.textContent = 'Signing in…';
+  try {
+    const res = await fetch(SCRIPT_URL, { method: 'POST', body: new URLSearchParams(new FormData(form)) });
+    const data = await res.json();
+    msg.textContent = data.ok ? 'You are signed in.' : 'Username or password is incorrect.';
+    if (data.ok) form.reset();
+  } catch (err) {
+    msg.textContent = 'Could not reach the server. Please try again.';
+  }
+  btn.disabled = false;
+});
+</script>
+</body></html>
